@@ -4477,6 +4477,7 @@
 
 ## others 
 
+- [leostera/spock](https://github.com/leostera/spock) - modern end-to-end formal specification language for agentic development
 - [kubernetes-sigs/kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) - Kubebuilder - SDK for building Kubernetes APIs using CRDs
 - [distribution/distribution](https://github.com/distribution/distribution) - The toolkit to pack, ship, store, and deliver container content
 - [AppsFlyer/local-pvc-releaser](https://github.com/AppsFlyer/local-pvc-releaser) - A Kubernetes controller designed to oversee Persistent Volume Claims (PVCs) associated with local storage on worker nodes. Its purpose is to enhance resilience and facilitate automatic recovery in the
