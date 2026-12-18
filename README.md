@@ -1880,6 +1880,7 @@
 
 ## Rust 
 
+- [leostera/spock](https://github.com/leostera/spock) - modern end-to-end formal specification language for agentic development
 - [01mf02/jaq](https://github.com/01mf02/jaq) - A jq clone focussed on correctness, speed, and simplicity
 - [ynqa/jnv](https://github.com/ynqa/jnv) - Interactive JSON filter using jq
 - [danialhasan/fasttlc](https://github.com/danialhasan/fasttlc) - 100x faster drop-in TLA+ model checker in Rust with bit-packed finite-domain compilation (TLC-compatible, zero Java)
