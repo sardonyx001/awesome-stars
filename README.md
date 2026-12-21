@@ -1706,7 +1706,7 @@
 - [python-jsonschema/jsonschema](https://github.com/python-jsonschema/jsonschema) - An implementation of the JSON Schema specification for Python
 - [andgineer/fastapi-celery](https://github.com/andgineer/fastapi-celery) - Python backend template: FastAPI + SQLAlchemy/Postgres + Celery/Redis + nginx
 - [idank/explainshell](https://github.com/idank/explainshell) - match command-line arguments to their help text
-- [zaironjacobs/get-chrome-driver](https://github.com/zaironjacobs/get-chrome-driver) - A tool to download and install ChromeDriver.
+- [zaironjacobs/get-chrome-driver](https://github.com/zaironjacobs/get-chrome-driver) - A tool to download and install ChromeDriver
 - [logpai/deep-loglizer](https://github.com/logpai/deep-loglizer) - A deep learning toolkit for log-based anomaly detection
 - [tomwardill/python-haiku](https://github.com/tomwardill/python-haiku) - A simple method to check if a string matches the syllable syntax for haiku
 - [kellyjonbrazil/jc](https://github.com/kellyjonbrazil/jc) - CLI tool and python library that converts the output of popular command-line tools, file-types, and common strings to JSON, YAML, or Dictionaries. This allows piping of output to tools like jq and sim
