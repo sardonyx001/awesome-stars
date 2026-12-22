@@ -4894,7 +4894,7 @@
 - [anishathalye/dotbot](https://github.com/anishathalye/dotbot) - A tool that bootstraps your dotfiles ⚡️
 - [acoyfellow/UserDO](https://github.com/acoyfellow/UserDO) - Authentication-enabled Durable Objects for Cloudflare Workers. Provides JWT auth, per-user SQLite tables with Zod schemas, KV storage, SSE real-time updates, and browser client. Extend one class to bu
 - [artsiomkorzun/1brc-walkthrough](https://github.com/artsiomkorzun/1brc-walkthrough) - The step-by-step walkthrough over 1brc challenge.
-- [wader/jqjq](https://github.com/wader/jqjq) - jq implementation of jq
+- [wader/jqjq](https://github.com/wader/jqjq) - I heard you like jq
 - [moby/hyperkit](https://github.com/moby/hyperkit) - A toolkit for embedding hypervisor capabilities in your application
 - [spring-projects/spring-shell](https://github.com/spring-projects/spring-shell) - Spring based shell
 - [dustin/go-humanize](https://github.com/dustin/go-humanize) - Go Humans! (formatters for units to human friendly sizes)
@@ -5130,7 +5130,6 @@
 - [plttn/fish-eza](https://github.com/plttn/fish-eza) - :fish: eza aliases for fish
 - [stephencwelch/Neural-Networks-Demystified](https://github.com/stephencwelch/Neural-Networks-Demystified) - Supporting code for short YouTube series Neural Networks Demystified.
 - [DeliriumProducts/aumo](https://github.com/DeliriumProducts/aumo) - 📜 The digital receipt of the future.
-- [name/website](https://github.com/name/website) - Personal Website
 - [ninja-build/ninja](https://github.com/ninja-build/ninja) - a small build system with a focus on speed
 - [talostrading/sonic](https://github.com/talostrading/sonic) - Sonic is a Go library for network and I/O programming that provides developers with a consistent asynchronous model, with a focus on achieving the lowest possible latency and jitter in Go.
 - [hydralauncher/hydra](https://github.com/hydralauncher/hydra) - Hydra Launcher is an open-source gaming platform created to be the single tool that you need
@@ -5291,7 +5290,7 @@
 - [mxkaske/mxkaske.dev](https://github.com/mxkaske/mxkaske.dev) - Build. Craft. Brew.
 - [sei40kr/fish-ranger-cd](https://github.com/sei40kr/fish-ranger-cd) - Automatically change the directory in fish after closing ranger
 - [guiluzsal/next-leaflet-tailwind](https://github.com/guiluzsal/next-leaflet-tailwind) - A boilerplate repo ready for web mapping with next, leaflet and tailwind
-- [jorgebucaran/hydro](https://github.com/jorgebucaran/hydro) - ❱ Ultra-pure, lag-free Fish prompt with async Git status
+- [jorgebucaran/hydro](https://github.com/jorgebucaran/hydro) - Fast fish_prompt with async Git status
 - [gmirey/LOC](https://github.com/gmirey/LOC) - LOC language
 - [bilde2910/Hauk](https://github.com/bilde2910/Hauk) - Open-source realtime location sharing
 - [aniyomiorg/aniyomi-website](https://github.com/aniyomiorg/aniyomi-website) - website for aniyomi
