@@ -1055,6 +1055,7 @@
 
 ## Java 
 
+- [jenkinsci/json-editor-parameter-plugin](https://github.com/jenkinsci/json-editor-parameter-plugin) - Jenkins plugin adding json editor as a parameter provider
 - [apache/maven](https://github.com/apache/maven) - Apache Maven core
 - [spring-cloud/spring-cloud-config](https://github.com/spring-cloud/spring-cloud-config) - External configuration (server and client) for Spring Cloud
 - [adamalexandru4/pgmq-spring](https://github.com/adamalexandru4/pgmq-spring) - PGMQ Java client using Spring framework
