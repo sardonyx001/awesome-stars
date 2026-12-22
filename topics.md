@@ -4480,6 +4480,7 @@
 
 ## others 
 
+- [jenkinsci/json-editor-parameter-plugin](https://github.com/jenkinsci/json-editor-parameter-plugin) - Jenkins plugin adding json editor as a parameter provider
 - [leostera/spock](https://github.com/leostera/spock) - modern end-to-end formal specification language for agentic development
 - [kubernetes-sigs/kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) - Kubebuilder - SDK for building Kubernetes APIs using CRDs
 - [distribution/distribution](https://github.com/distribution/distribution) - The toolkit to pack, ship, store, and deliver container content
