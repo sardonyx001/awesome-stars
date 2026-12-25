@@ -750,7 +750,7 @@
 
 ## archlinux 
 
-- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - HyprFlux : Minimal, productive, elegant, and fast
+- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - A complete, themed Hyprland desktop on Arch Linux
 - [yutkat/dotfiles](https://github.com/yutkat/dotfiles) - The best and strongest dotfiles. Editor: Neovim; Shell: zsh(zinit, powerlevel10k); Terminal: WezTerm; Desktop: Hyprland, walker, dunst; OS: NixOS, ArchLinux (Ubuntu/Fedora/CentOS)
 
 ## arduino 
@@ -3620,7 +3620,7 @@
 - [spicetify/cli](https://github.com/spicetify/cli) - Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux.
 - [XAMPPRocky/tokei](https://github.com/XAMPPRocky/tokei) - Count your code, quickly.
 - [runtipi/runtipi](https://github.com/runtipi/runtipi) - Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨
-- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - HyprFlux : Minimal, productive, elegant, and fast
+- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - A complete, themed Hyprland desktop on Arch Linux
 - [StamusNetworks/Clear-NDR-ISO](https://github.com/StamusNetworks/Clear-NDR-ISO) - A Suricata based NDR distribution
 - [orbstack/orbstack](https://github.com/orbstack/orbstack) - Fast, light, simple Docker containers & Linux machines
 - [Aylur/dotfiles](https://github.com/Aylur/dotfiles) - My personal config files
@@ -4469,7 +4469,7 @@
 
 ## operating-system 
 
-- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - HyprFlux : Minimal, productive, elegant, and fast
+- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - A complete, themed Hyprland desktop on Arch Linux
 - [beclab/Olares](https://github.com/beclab/Olares) - Open-Source Personal Cloud OS for Always-On Agents
 - [andrewrk/HellOS](https://github.com/andrewrk/HellOS) - "hello world" x86 kernel example
 
