@@ -274,7 +274,7 @@
 - [AnswerDotAI/fasthtml-example](https://github.com/AnswerDotAI/fasthtml-example) - Example fasthtml applications demonstrating a range of web programming techniques
 - [panr/hugo-theme-terminal](https://github.com/panr/hugo-theme-terminal) - A simple, retro theme for Hugo
 - [orderedlist/minimal](https://github.com/orderedlist/minimal) - A Theme for GitHub Pages
-- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - HyprFlux : Minimal, productive, elegant, and fast
+- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - A complete, themed Hyprland desktop on Arch Linux
 - [refact0r/system24](https://github.com/refact0r/system24) - a tui-style discord theme
 - [TessavWalstijn/firefox.custom](https://github.com/TessavWalstijn/firefox.custom) - Custom styling to make FireFox more like Arc and/or Edge
 - [jeycaarce/message](https://github.com/jeycaarce/message) - 
