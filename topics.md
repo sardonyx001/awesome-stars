@@ -1883,7 +1883,6 @@
 - [fnproject/fn](https://github.com/fnproject/fn) - The container native, cloud agnostic serverless platform.
 - [whalebrew/whalebrew](https://github.com/whalebrew/whalebrew) - Homebrew, but with Docker images
 - [maildev/maildev](https://github.com/maildev/maildev) - :mailbox: SMTP Server + Web Interface for viewing and testing emails during development.
-- [authelia/authelia](https://github.com/authelia/authelia) - The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.
 - [abiosoft/colima](https://github.com/abiosoft/colima) - Container runtimes on macOS (and Linux) with minimal setup
 - [b1-systems/hello-docker-world](https://github.com/b1-systems/hello-docker-world) - a smallest docker example used for testing and training
 - [infrastructure-as-code/docker-hello-world](https://github.com/infrastructure-as-code/docker-hello-world) - A Hello World service with Prometheus instrumentation
