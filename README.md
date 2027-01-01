@@ -276,7 +276,7 @@
 - [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - A complete, themed Hyprland desktop on Arch Linux
 - [refact0r/system24](https://github.com/refact0r/system24) - a tui-style discord theme
 - [TessavWalstijn/firefox.custom](https://github.com/TessavWalstijn/firefox.custom) - Custom styling to make FireFox more like Arc and/or Edge
-- [neiesc/awesome-minimalist](https://github.com/neiesc/awesome-minimalist) - A curated list of awesome minimalist frameworks (simple and lightweight).
+- [neiesc/awesome-minimalist](https://github.com/neiesc/awesome-minimalist) - A curated list of minimalist frameworks and libraries — simple, lightweight, and focused on the essentials. Every section is sorted alphabetically.
 - [jeycaarce/message](https://github.com/jeycaarce/message) - 
 - [jgthms/bulma](https://github.com/jgthms/bulma) - Modern CSS framework based on Flexbox
 - [guiluzsal/next-leaflet-tailwind](https://github.com/guiluzsal/next-leaflet-tailwind) - A boilerplate repo ready for web mapping with next, leaflet and tailwind
@@ -1481,7 +1481,7 @@
 - [4chan/4chan-API](https://github.com/4chan/4chan-API) - Documentation for 4chan's read-only JSON API.
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers
 - [geohot/fromthetransistor](https://github.com/geohot/fromthetransistor) - From the Transistor to the Web Browser, a rough outline for a 12 week course
-- [jla524/fromthetensor](https://github.com/jla524/fromthetensor) - From the Tensor to Stable Diffusion, a rough outline for a 10 week course.
+- [jyronee/fromthetensor](https://github.com/jyronee/fromthetensor) - From the Tensor to Stable Diffusion, a rough outline for a 10 week course.
 - [leereilly/games](https://github.com/leereilly/games) - Archived — A list of games, add-ons, maps, etc. hosted on GitHub. Any genre. Any platform. Any engine.
 - [cat-milk/Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) - Anime Girls Holding Programming Books
 - [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🫧
